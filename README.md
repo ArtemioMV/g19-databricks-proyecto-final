@@ -1,3 +1,4 @@
+
 # Ingeniería de Datos e IA con Databricks
 
 ## Proyecto Final - Productos de Datos Batch y Real Time
@@ -10,9 +11,7 @@
 
 ## Descripción del proyecto
 
-Implementación de dos productos de datos, Comercial y Telemetría, 
-mediante arquitectura Medallón en Databricks, utilizando 
-procesamiento Batch y Structured Streaming.
+Implementación de dos productos de datos, Comercial y Telemetría, mediante arquitectura Medallón en Databricks, utilizando procesamiento Batch y Spark Structured Streaming.
 
 ## Arquitectura
 
@@ -24,9 +23,9 @@ Landing → Bronce → Plata → Oro → Dashboards AI/BI
 - Gestión histórica de dimensiones con SCD Tipo 2.
 - Evolución de esquema.
 - Limpieza, deduplicación y transformación de datos.
-- Indicadores comerciales mediante funciones de ventana.
-- Orquestación con Job programado.
-- Ejecución condicional según disponibilidad de archivos nuevos.
+- Cálculo de indicadores comerciales mediante funciones de ventana.
+- Orquestación mediante Job programado.
+- Ejecución condicional según disponibilidad de nuevos archivos.
 
 ### Resultados
 
@@ -47,7 +46,7 @@ Landing → Bronce → Plata → Oro → Dashboards AI/BI
 - Procesamiento incremental con AvailableNow y checkpoints.
 - Transformación mediante foreachBatch y MERGE.
 - Validación de temperaturas y deduplicación de lecturas.
-- Análisis de tendencias y ventanas de tiempo.
+- Análisis de tendencias mediante ventanas de tiempo.
 - Orquestación mediante trigger File Arrival.
 
 ### Resultados
@@ -83,14 +82,7 @@ Landing → Bronce → Plata → Oro → Dashboards AI/BI
 
 - Calidad e integridad de datos.
 - Procesamiento incremental.
-- Idempotencia en ambos productos.
+- Idempotencia en ambos productos de datos.
 - Evolución de esquema.
 - Reinicio controlado mediante parámetros.
 - Ejecución automatizada de los Jobs.
-
-## Estado del proyecto
-
-Implementación finalizada y validada.
-
-Los dashboards publicados requieren permisos de acceso
-al Workspace de Databricks.
