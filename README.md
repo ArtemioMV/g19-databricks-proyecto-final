@@ -2,7 +2,7 @@
 
 ## Proyecto Final - Productos de Datos Batch y Real Time
 
-**Autor:** Artemio Marín Vilcazan  
+**Autor:** Artemio Marin Vilcazan  
 **Grupo:** G19  
 **Institución:** Smart Data  
 **Docente:** Andrés Forero  
